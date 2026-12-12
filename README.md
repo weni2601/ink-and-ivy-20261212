@@ -1,8 +1,8 @@
 # Ink & Ivy — The Cartographer's Maze
 
-![make.fun competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![make.fun rank](https://make.fun/badge/best-maze-game-20261212-1200/weni2601/ink-and-ivy-20261212/rank.svg)
-![make.fun reward](https://make.fun/badge/best-maze-game-20261212-1200/weni2601/ink-and-ivy-20261212/reward.svg)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/weni2601/ink-and-ivy-20261212/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/weni2601/ink-and-ivy-20261212/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A hedge-maze game about charting what you walk. You are a cartographer with a
 lantern, surveying three dusk gardens — the Outer Hedge, the Ivy Court, and
